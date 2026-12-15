@@ -1,0 +1,239 @@
+body {
+    background-color: #09090d;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Top Bar (Matches Home Page) */
+.CONTAINER {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background-color: #111118;
+    border-bottom: 1px solid #262633;
+}
+
+.CONTAINER h1 {
+    margin: 0;
+    color: white;
+    letter-spacing: 3px;
+}
+
+.list {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.list a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.list a:hover,
+.list a.Red_Text {
+    color: #e50914;
+}
+
+/* Dark Cinema Banner */
+.Hero_Banner {
+    text-align: center;
+    padding: 40px 20px 25px;
+    background: linear-gradient(to bottom, #24080b, #09090d);
+}
+
+.Hero_Banner h2 {
+    margin: 0 0 8px 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.Hero_Banner p {
+    margin: 0;
+    color: #bbb;
+}
+
+/* Glowing Card Box */
+.Box {
+    background: linear-gradient(145deg, #1b1b26, #12121a);
+    width: 390px;
+    margin: 25px auto 40px;
+    padding: 30px;
+    border: 1px solid #2e2e40;
+    border-top: 4px solid #e50914;
+    border-radius: 14px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8);
+}
+
+.Wide_Box {
+    width: 550px;
+}
+
+/* Small Red & Gold Tags */
+.Badge {
+    display: inline-block;
+    background-color: rgba(229, 9, 20, 0.2);
+    color: #ff4d57;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.VIP_Tag {
+    display: inline-block;
+    background-color: rgba(255, 193, 7, 0.2);
+    color: #ffc107;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.Box h3 {
+    margin: 0 0 5px 0;
+    font-size: 22px;
+}
+
+.Small_Text {
+    color: #999;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+/* Member Details Box inside Profile */
+.Info_Row {
+    background-color: #1f1f2b;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #333;
+}
+
+.Info_Row p {
+    margin: 8px 0;
+    color: #ddd;
+}
+
+/* Input Boxes */
+input {
+    width: 93%;
+    padding: 12px;
+    margin-top: 6px;
+    background-color: #22222f;
+    color: white;
+    border: 1px solid #3c3c4f;
+    border-radius: 8px;
+}
+
+/* Glowing Red Button */
+.Btn {
+    display: inline-block;
+    background-color: #e50914;
+    color: white;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(229, 9, 20, 0.5);
+    transition: 0.2s;
+}
+
+.Btn:hover {
+    background-color: #ff1e27;
+    transform: translateY(-2px);
+}
+
+/* OR Divider */
+.Or_Text {
+    text-align: center;
+    color: #777;
+    font-size: 12px;
+    margin: 22px 0;
+    letter-spacing: 1px;
+}
+
+/* Social & Create Account Buttons */
+.Social_Btn {
+    display: block;
+    text-align: center;
+    padding: 11px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.Social_Btn:hover {
+    transform: translateY(-2px);
+}
+
+.Gmail_Btn {
+    background-color: white;
+    color: #222;
+}
+
+.FB_Btn {
+    background-color: #1877f2;
+    color: white;
+}
+
+.Create_Btn {
+    background-color: #22222f;
+    color: white;
+    border: 1px solid #444;
+}
+
+.Back_Link {
+    color: #aaa;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 14px;
+}
+
+.Back_Link:hover {
+    color: white;
+}
+
+/* Booking History Table */
+table {
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+    border-color: #333;
+}
+
+th {
+    background-color: #22222f;
+    color: #ff4d57;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    color: #ccc;
+}
+.Clear_Btn{
+    margin:20px 0;
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:#e50914;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.Clear_Btn:hover{
+    background:#b20710;
+    transform:scale(1.05);
+}
