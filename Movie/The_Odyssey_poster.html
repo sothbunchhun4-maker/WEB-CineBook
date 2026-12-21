@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>CINEBOOK - The Odyssey</title>
+        <link rel="stylesheet" href="../style.css">
+    </head>
+    <body>
+<nav>
+    <h1>CINEBOOK</h1>
+    <div>
+        <a href="../index.html">Home</a>
+        <a href="../About.html">About</a>
+        <a href="../Profile.html">User</a>
+        <a href="../Contact.html">Contact</a>
+    </div>
+</nav>
+<main>
+    <section class="card movie-details">
+        <img src="../Picture/The_Odyssey_poster.jpg" alt="The Odyssey">
+        <div>
+            <h2>The Odyssey</h2>
+            <p>Action . Adventure . Fantasy . 2h 52m</p>
+            <p>The Odyssey is an ancient Greek epic poem attributed to Homer that follows Odysseus, king of Ithaca, on his ten-year journey home after the ten-year Trojan War. Along the way, he faces mythical monsters, divine wrath, and temptation, while his wife Penelope and son Telemachus fend off over a hundred suitors vying for his throne.</p>
+            <a class="btn" href="https://www.youtube.com/watch?v=Mzw2ttJD2qQ" target="_blank" rel="noopener noreferrer">Watch Trailer</a>
+        </div>
+    </section>
+<section class="card">
+    <h2>Show Time</h2>
+    <div class="times" id="times">
+        <button>10:00 AM</button>
+        <button>11:00 AM</button>
+        <button>1:00 PM</button>
+        <button>4:00 PM</button>
+        <button>7:00 PM</button>
+    </div>
+    <h2>Select Seat</h2>
+    <p>Gray = available, green = selected, red = booked</p>
+    <div class="screen">SCREEN</div>
+    <div id="seats"></div>
+    <p id="seatCount">Selected Seats: 0</p>
+    <p id="totalPrice">Total: $0</p>
+    <button id="bookNow">Book Now</button>
+</section>
+</main>
+<script src="../script.js"></script>
+</body>
+</html>

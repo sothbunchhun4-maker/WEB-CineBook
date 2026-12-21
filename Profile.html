@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head><meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>CINEBOOK - Profile</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <nav>
+        <h1>CINEBOOK</h1>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Bookings.html">Booking</a>
+            <a href="User.html">User</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </nav>
+    <section class="hero">
+        <h1>MY CINEBOOK ACCOUNT</h1>
+        <p>Manage your reserved cinema tickets</p>
+    </section>
+    <main>
+        <section class="card">
+            <h2>Member Profile</h2>
+            <p id="memberName">Guest (demo account)</p>
+            <a href="User.html" class="btn">Back to Login</a>
+        </section>
+        <section class="card">
+            <h2>My Booking History</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Movie</th>
+                            <th>Time</th>
+                            <th>Seat</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookingRow">  </tbody>
+                </table>
+            </div>
+            <button id="clearBookings" type="button">Clear All Bookings</button> 
+        <a href="index.html" class="btn">Browse Movies</a>
+    </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

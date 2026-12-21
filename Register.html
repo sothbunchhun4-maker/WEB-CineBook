@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>CINEBOOK - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h1>CINEBOOK</h1>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Bookings.html">Booking</a>
+            <a href="User.html">User</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </nav>
+    <section class="hero">
+        <h1>JOIN CINEBOOK</h1>
+        <p>Demo registration (no real account is created)</p>
+    </section>
+    <main>
+        <section class="card">
+            <h2>Create Account</h2>
+            <form id="registerForm">
+                <label>Full Name<input id="fullName" required></label>
+                <label>Age<input type="number" min="1" max="120" required></label>
+                <label>Phone Number<input type="tel" required></label>
+                <label>Email<input type="email" required></label>
+                <label>Password<input type="password" required></label>
+                <button type="submit">Sign Up (Demo)</button>
+            </form>
+            <p><a href="User.html">Back to Login</a></p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

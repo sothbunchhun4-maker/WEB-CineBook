@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>CINEBOOK - Booking</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <nav>
+        <h1>CINEBOOK</h1>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="About.html">About</a>
+            <a href="Bookings.html">Booking</a>
+            <a href="User.html">User</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </nav>
+    <section class="hero">
+        <h1 id="movieTitle">Spider-Man: Brand New Day</h1>
+        <p>Select a showtime and your seats.</p>
+        <a href="https://www.youtube.com/watch?v=8TZMtslA3UY&t=14s" target="_blank" rel="noopener noreferrer">Watch Spider-Man trailer</a>
+    </section>
+    <main>
+        <section class="card">
+            <h2>Choose showtime</h2>
+            <div class="times" id="times">
+                <button type="button">10:00 AM</button>
+                <button type="button">1:00 PM</button>
+                <button type="button">4:00 PM</button>
+                <button type="button">7:00 PM</button>
+            </div>
+            <h2>Choose seats</h2>
+            <p class="muted">Gray = available, green = selected, dark red = booked</p>
+            <div class="screen">SCREEN</div>
+            <div id="seats"></div>
+            <p id="seatCount">Seats Selected: 0</p>
+            <p id="totalPrice">Total: $0</p>
+            <button id="bookNow" type="button">Book Now</button>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

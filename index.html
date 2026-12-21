@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>CINEBOOK - Home</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+  <nav>
+    <h1>CINEBOOK</h1>
+    <div>
+      <a href="index.html">Home</a>
+      <a href="About.html">About</a>
+      <a href="Bookings.html">Booking</a>
+      <a href="User.html">User</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+  </nav>
+  <section class="hero">
+    <h1>Welcome to CINEBOOK</h1>
+    <p>Browse movies and book cinema seats.</p>
+  </section>
+  <main>
+    <label for="search">Search movies</label>
+    <input id="search" placeholder="Enter a movie name">
+    <div class="grid" id="movies">
+      <article class="movie" data-name="spider-man: brand new day">
+        <img src="Picture/Spider-Man.jpg" alt="Spider-Man: Brand New Day">
+        <h3>Spider-Man: Brand New Day</h3>
+        <a class="btn" href="Movie/Spider-Man.html">Book</a>
+      </article>
+      <article class="movie" data-name="the odyssey">
+        <img src="Picture/The_Odyssey_poster.jpg" alt="The Odyssey">
+        <h3>The Odyssey</h3>
+        <a class="btn" href="Movie/The_Odyssey_poster.html">Book</a>
+      </article>
+      <article class="movie" data-name="insidious">
+        <img src="Picture/Insidious_.jpg" alt="Insidious">
+        <h3>Insidious</h3>
+        <a class="btn" href="Movie/Insidious_.html">Book</a>
+      </article>
+      <article class="movie" data-name="doomsday">
+        <img src="Picture/DoomsDay.jpg" alt="DoomsDay">
+        <h3>DoomsDay</h3>
+        <a class="btn" href="Movie/DoomsDay.html">Book</a>
+      </article>
+      <article class="movie" data-name="toy story 5">
+        <img src="Picture/Toy_Story_5.jpg" alt="Toy Story 5">
+        <h3>Toy Story 5</h3>
+        <a class="btn" href="Movie/Toy_Story_5.html">Book</a>
+      </article>
+      <article class="movie" data-name="verity">
+        <img src="Picture/Verity.jpg" alt="Verity">
+        <h3>Verity</h3>
+        <a class="btn" href="Movie/Verity.html">Book</a>
+      </article>
+    </div>
+    <p id="noResults" hidden>No movies found.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
