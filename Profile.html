@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<<<<<<< HEAD
     <head><meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
         <title>CINEBOOK - Profile</title>
@@ -46,5 +47,124 @@
     </section>
 </main>
 <script src="script.js"></script>
+=======
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEBOOK - Profile</title>
+    <link rel="stylesheet" href="User.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <nav class="CONTAINER">
+        <h1>CINEBOOK</h1>
+        <ul class="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="About.html">About</a></li>
+            <li><a href="Profile.html" class="Red_Text">User</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Cinema Header Banner -->
+    <div class="Hero_Banner">
+        <h2>MY CINEBOOK ACCOUNT</h2>
+        <p>Manage your membership and reserved cinema tickets</p>
+    </div>
+
+    <!-- VIP Member Card -->
+    <div class="Box">
+        <div class="VIP_Tag">★ VIP MEMBER</div>
+        <h3>Hong Bunheng</h3>
+        <p class="Small_Text">Active Account</p>
+
+        <div class="Info_Row">
+            <p><strong>Age:</strong> 19</p>
+            <p><strong>Phone:</strong> 012 345 678</p>
+            <p><strong>Email:</strong> bunheng@gmail.com</p>
+        </div><br>
+
+        <a href="User.html" class="Btn">Logout</a>
+    </div>
+
+    <!-- Booking History Card -->
+    <div class="Box Wide_Box">
+        <div class="Badge">TICKETS</div>
+        <h3>My Booking History</h3>
+        <p class="Small_Text">Your booked movies will appear here</p>
+ <button class="Clear_Btn" onclick="clearBookings()">
+    Clear All Bookings
+</button>
+       <table border="1">
+
+    <thead>
+        <tr>
+            <th>Movie</th>
+            <th>Time</th>
+            <th>Seat</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+
+    <tbody id="bookingRow">
+        <tr>
+            <td colspan="4">No bookings yet.</td>
+        </tr>
+    </tbody>
+
+</table><br>
+
+        <a href="index.html" class="Btn">Browse Movies</a>
+    </div>
+
+
+<script>
+
+const bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+
+const bookingRow = document.getElementById("bookingRow");
+
+if (bookings.length > 0) {
+
+    bookingRow.innerHTML = "";
+
+    bookings.forEach(booking => {
+
+        bookingRow.innerHTML += `
+            <tr>
+                <td>${booking.movie}</td>
+                <td>${booking.time}</td>
+                <td>${booking.seats.join(", ")}</td>
+                <td>$${booking.total}</td>
+            </tr>
+        `;
+
+    });
+
+}
+</script>
+<script>
+function clearBookings() {
+
+    if(confirm("Are you sure you want to clear all bookings?")) {
+
+        localStorage.removeItem("bookings");
+
+        const bookingRow =
+            document.getElementById("bookingRow");
+
+        if (bookingRow) {
+            bookingRow.innerHTML = "";
+        }
+
+        alert("All bookings have been cleared.");
+
+        location.reload();
+    }
+
+}
+</script>
+>>>>>>> origin/main
 </body>
 </html>

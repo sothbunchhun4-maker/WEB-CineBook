@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+<<<<<<< HEAD
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -44,5 +45,293 @@
 </section>
 </main>
 <script src="../script.js"></script>
+=======
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CINEBOOK - Verity</title>
+    <link rel="stylesheet" href="Movie.css">
+</head>
+<body>
+    <nav class="CONTAINER">
+        <h1>CINEBOOK</h1>
+        <ul class="list">
+            <li><a href="../index.html">Home</a></li>           
+         <li><a href="../About.html">About</a></li>
+           <li><a href="../Profile.html">User</a></li>
+            <li><a href="../Contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+   
+    <section class="Details_Box">
+        <div class="Details_Poster">
+            <img src="../Picture/Verity.jpg" alt="Verity">        
+        </div>
+
+        <div class="Details_Info">
+            <h2>Verity</h2>
+            <p class="Kind">Psychological thriller .1h 54m</p>
+            <p class="story">
+              Verity is a 2018 psychological romantic thriller by Colleen Hoover about a struggling writer who uncovers a disturbing secret autobiography while staying at an injured author's home.            </p>
+            <a href="https://www.youtube.com/watch?v=xdPMKhjMSFs"class="Trailer">Watch Trailer</a>
+
+        </div>
+    </section>
+
+    <section class="Booking_part">
+        <h3>Show Time </h3>
+        <div class="Show_Time">
+             <button class="Time" onclick="this.classList.toggle('active')">10:00 AM</button>
+            <button class="Time" onclick="this.classList.toggle('active')">11:00 AM</button>
+            <button class="Time" onclick="this.classList.toggle('active')">1:00 PM</button>
+            <button class="Time" onclick="this.classList.toggle('active')">4:00 PM</button>
+            <button class="Time" onclick="this.classList.toggle('active')">7:00 PM</button>
+        </div>
+        <h3>Select Seat</h3>
+        <div class="Legend">
+          <div class="Legend_Item">
+              <div class="available"></div> Available
+          </div>
+          <div class="Legend_Item">
+              <div class="selected"></div> Selected
+          </div>
+          <div class="Legend_Item">
+              <div class="booked"></div> Booked
+          </div>
+        </div>
+        <div class="Screen">SCREEN</div>
+        <div class="Seat_Area">
+            <div class="Row">
+                <button class="seat">A1</button>
+                <button class="seat">A2</button>
+                <button class="seat">A3</button>
+                <button class="seat">A4</button>
+                <button class="seat">A5</button>
+                <div class="Space"></div>
+                <button class="seat">A6</button>
+                <button class="seat">A7</button>
+                <button class="seat">A8</button>
+                <button class="seat">A9</button>
+                <button class="seat">A10</button>
+            </div>
+            <div class="Row">
+               <button class="seat">B1</button>
+                <button class="seat">B2</button>
+                <button class="seat">B3</button>
+                <button class="seat">B4</button>
+                <button class="seat">B5</button>
+                <div class="Space"></div>
+                <button class="seat">B6</button>
+                <button class="seat">B7</button>
+                <button class="seat">B8</button>
+                <button class="seat">B9</button>
+                <button class="seat">B10</button>
+            </div>
+            <div class="Row">
+                <button class="seat">C1</button>
+                <button class="seat">C2</button>
+                <button class="seat">C3</button>
+                <button class="seat">C4</button>
+                <button class="seat">C5</button>
+                <div class="Space"></div>
+                 <button class="seat">C6</button>
+                <button class="seat">C7</button>
+                <button class="seat">C8</button>
+                <button class="seat">C9</button>
+                <button class="seat">C10</button>
+            </div>
+            <div class="Row">
+                <button class="seat">D1</button>
+                <button class="seat">D2</button>
+                <button class="seat">D3</button>
+                <button class="seat">D4</button>
+                <button class="seat">D5</button>
+                <div class="Space"></div>
+                <button class="seat">D6</button>
+                <button class="seat">D7</button>
+                <button class="seat">D8</button>
+                <button class="seat">D9</button>
+                <button class="seat">D10</button>
+                </div>
+            <div class="Row">
+                <button class="seat">E1</button>
+                <button class="seat">E2</button>
+                <button class="seat">E3</button>
+                <button class="seat">E4</button>
+                <button class="seat">E5</button>
+                <div class="Space"></div>
+                <button class="seat" >E6</button>
+                <button class="seat" >E7</button>
+                <button class="seat" >E8</button>
+                <button class="seat" >E9</button>
+                <button class="seat" >E10</button>
+            </div>
+        </div>
+    </section>
+<div class="Booking_Info">
+
+    <h3 id="seatCount">Selected Seats: 0</h3>
+
+    <h3 id="totalPrice">Total: $0</h3>
+
+    <button class="Book_Btn" onclick="bookTicket()">
+        Book Now
+    </button>
+    
+<script>
+const movieName =
+document.querySelector(".Details_Info h2").innerText;
+
+loadBookedSeats();
+
+function loadBookedSeats() {
+
+    const bookings =
+        JSON.parse(localStorage.getItem("bookings")) || [];
+
+    bookings.forEach(booking => {
+
+        if (booking.movie === movieName) {
+
+            booking.seats.forEach(seatNumber => {
+
+                document.querySelectorAll(".seat").forEach(seat => {
+
+                    if (seat.innerText === seatNumber) {
+                        seat.classList.add("booked");
+                        seat.disabled = true;
+                    }
+
+                });
+
+            });
+
+        }
+
+    });
+
+}
+const seatPrice = 5;
+
+const seats = document.querySelectorAll(".seat");
+const times = document.querySelectorAll(".Time");
+
+times.forEach(time => {
+
+    time.addEventListener("click", () => {
+
+        times.forEach(t =>
+            t.classList.remove("active")
+        );
+
+        time.classList.add("active");
+    });
+
+});
+
+seats.forEach(seat => {
+
+    seat.addEventListener("click", () => {
+
+        if (seat.classList.contains("booked")) {
+            return;
+        }
+
+        seat.classList.toggle("selected");
+        updateBooking();
+
+    });
+
+});
+
+function updateBooking() {
+
+    const selectedSeats =
+        document.querySelectorAll(".seat.selected");
+
+    const count =
+        selectedSeats.length;
+
+    const total =
+        count * seatPrice;
+
+    document.getElementById("seatCount").innerText =
+        "Selected Seats: " + count;
+
+    document.getElementById("totalPrice").innerText =
+        "Total Price: $" + total;
+}
+
+function bookTicket() {
+
+    const selectedSeats =
+        document.querySelectorAll(".seat.selected");
+
+    const selectedTime =
+        document.querySelector(".Time.active");
+
+    if (!selectedTime) {
+
+        alert("Please select a show time.");
+        return;
+    }
+
+    if (selectedSeats.length === 0) {
+
+        alert("Please select at least one seat.");
+        return;
+    }
+
+    let seats = [];
+
+    selectedSeats.forEach(seat => {
+
+        seats.push(seat.innerText);
+
+    });
+
+    const booking = {
+
+        movie: movieName,
+        time: selectedTime.innerText,
+        seats: seats,
+        total: seats.length * seatPrice
+
+    };
+
+    let bookings =
+JSON.parse(localStorage.getItem("bookings")) || [];
+
+bookings.push(booking);
+
+localStorage.setItem(
+ "bookings",
+ JSON.stringify(bookings)
+);
+
+selectedSeats.forEach(seat => {
+
+    seat.classList.remove("selected");
+    seat.classList.add("booked");
+    seat.disabled = true;
+
+});
+
+
+    alert(
+    "Booking Successful!\n\n" +
+    "Movie: " + booking.movie + "\n" +
+    "Time: " + booking.time + "\n" +
+    "Seats: " + booking.seats.join(", ") + "\n" +
+    "Total: $" + booking.total
+);
+
+window.location.href = "../Profile.html";
+}
+
+</script>
+</div>
+>>>>>>> origin/main
 </body>
 </html>
