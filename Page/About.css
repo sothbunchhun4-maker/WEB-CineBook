@@ -4,7 +4,6 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
-
 body {
     background-color: black;
 }
@@ -12,7 +11,7 @@ body {
 .Banner {
     background-image:
     linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.9)),
-    url("Picture/Spider-Man.jpg");
+    url("../Picture/Spider-Man.jpg");
     background-size: cover;
     background-position: center;
     padding-bottom: 50px;
@@ -70,7 +69,7 @@ body {
     border-radius: 15px;
     box-shadow: 0 0 20px rgba(229, 9, 20, 0.3);
     color: white;      
-
+}
 .About_Box h2,
 .About_Box h3{
     color: #e50914;
