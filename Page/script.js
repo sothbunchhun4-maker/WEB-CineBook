@@ -1,4 +1,4 @@
-// Simple CINEBOOK JavaScript. Bookings are saved in this browser only.
+// Bookings are saved in this browser only.
 const $ = id => document.getElementById(id);
 const movies = ['Spider-Man: Brand New Day', 'The Odyssey', 'Insidious', 'DoomsDay', 'Toy Story 5', 'Verity'];
 const ticketPrice = 5; // $5 per seat, as in the original movie pages.
