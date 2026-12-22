@@ -3,8 +3,6 @@
     box-sizing: border-box;
 }
 body { 
-    margin: 0; 
-    font-family: Arial, sans-serif; 
     background: black; 
     color: white; 
 }
@@ -12,23 +10,23 @@ nav { display: flex;
      align-items: center; 
      justify-content: space-between; 
      gap: 16px; 
-     padding: 18px 5%;
-      background: black; 
-      flex-wrap: wrap; 
+     padding: 18px;
+     background: black; 
+     flex-wrap: wrap; 
     }
-nav h1 { margin: 0;
+nav h1 {
     color: red; 
 }
 nav a { color: white;
      text-decoration: none;
-      margin-right: 15px;
+     margin-right: 15px;
      }
 nav a:hover, nav a.active { 
     color: lightcoral; 
 }
 main { max-width: 1050px; 
     margin: 30px auto;
-     padding: 0 18px;
+     padding:18px;
      }
 h1,h2,h3 { 
     margin-top: 20px; 
@@ -100,13 +98,13 @@ input {
     display: block;
     cursor: pointer;
 }
- .movie h3 {
+.movie h3 {
      min-height: 2.4em;
- }
- .movie .btn {
+}
+.movie .btn {
      align-self: flex-start;
      margin-top: auto;
- }
+}
 .movie img:hover {
     transform: scale(1);
     filter: brightness(1);
@@ -114,21 +112,21 @@ input {
 .movie a {
      color: white; 
     } 
-    .muted { 
+.muted { 
         color: aliceblue;
-     }
+}
 .times,.seat-row { 
     display: flex;
      gap: 9px; 
      margin: 12px 0; 
      flex-wrap: wrap;
-     }
+}
 .times button,.seat { 
     background: gray;
  }
 .times button.active,.seat.selected {
      background: green;
-     }
+}
 .seat.booked {
      background:darkred; 
      cursor: not-allowed; 
@@ -149,7 +147,7 @@ input {
 }
 table { 
     width: 100%; border-collapse: collapse; 
-    margin: 18px 0;
+    margin: 18px ;
  }
 th,td {
      border: 1px solid gray; 
