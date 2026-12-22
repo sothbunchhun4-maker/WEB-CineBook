@@ -1,4 +1,4 @@
-// Simple CINEBOOK JavaScript. Bookings are saved in this browser only.
+// Bookings are saved in this browser only.
 const $ = id => document.getElementById(id);
 const movies = ['Spider-Man: Brand New Day', 'The Odyssey', 'Insidious', 'DoomsDay', 'Toy Story 5', 'Verity'];
 const ticketPrice = 5; // $5 per seat, as in the original movie pages.
@@ -13,9 +13,11 @@ function saveBookings(bookings) { localStorage.setItem('bookings', JSON.stringif
 // Home: filter movie cards.
 if ($('search')) {
     $('search').addEventListener('input', () => {
+        const query = $('search').value.trim().toLowerCase().replace(/[^a-z0-9]/g, '');
         let found = 0;
         document.querySelectorAll('.movie').forEach(card => {
-            const show = card.dataset.name.includes($('search').value.trim().toLowerCase());
+            const name = card.querySelector('h3').textContent.toLowerCase().replace(/[^a-z0-9]/g, '');
+            const show = name.includes(query);
             card.hidden = !show;
             if (show) found++;
         });
@@ -76,7 +78,7 @@ if ($('seats')) {
         if ([...selected].some(s => taken.includes(s))) { showSeats(); return alert('A seat was already booked. Please choose again.'); }
         bookings.push({ movie, time: chosenTime, seats: [...selected], total: selected.size * ticketPrice });
         saveBookings(bookings);
-        alert('Booking successful!'); location.href = location.pathname.includes('/Movie/') ? '../Profile.html' : 'Profile.html';
+        alert('Booking successful!'); location.href = location.pathname.includes('/Movie/') ? '../Page/Profile.html' : 'Profile.html';
     });
 }
 
